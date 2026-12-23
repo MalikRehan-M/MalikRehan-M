@@ -6,4 +6,4 @@ Senior Software Engineer at BrainerHub Solutions. I build multi-tenant SaaS prod
 
 **Work with:** Angular · TypeScript · Node.js · ASP.NET Web API · MongoDB · Neo4j · NATS · Stripe · AWS Cognito, S3, Lambda and SQS · Playwright
 
-[Portfolio](https://malikrehan-m.github.io/) · [LinkedIn](https://www.linkedin.com/in/malikrehan-meeranaik-aa2967238/) · [Email](mailto:malikrehan.meeranaik@gmail.com)
+[Portfolio](https://malikrehan-m.github.io/) · [LinkedIn](https://www.linkedin.com/in/malikrehan-meeranaik/) · [Email](mailto:malikrehan.meeranaik@gmail.com)
